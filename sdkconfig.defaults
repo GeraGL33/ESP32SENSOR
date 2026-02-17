@@ -1,0 +1,8 @@
+# Configuración por defecto para ESP32 WROVER Kit
+CONFIG_IDF_TARGET="esp32"
+
+# WiFi sin power save para mejor conectividad
+CONFIG_ESP_WIFI_PS_NONE=y
+
+# Optimizaciones de rendimiento
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
